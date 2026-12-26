@@ -1,6 +1,6 @@
-# RayuCode Icons — 3,000 Icon Library
+# RayuCode Icons — 3,100 Icon Library
 
-The official **RayuCode Icons** gallery: a single, self-contained static site for browsing, previewing, and exporting 3,000 flat app-tile icons.
+The official **RayuCode Icons** gallery: a single, self-contained static site for browsing, previewing, and exporting 3,100 flat app-tile icons.
 
 ## What's inside
 
@@ -9,7 +9,8 @@ The official **RayuCode Icons** gallery: a single, self-contained static site fo
 
 ## Features
 
-- **3,000 icons** across **15 collections**
+- **3,100 icons** across **15 collections**
+- **App collection (300 icons)** — includes developer and productivity brands such as **GitHub, Git, Jira, Trello, CADT**, VS Code, Docker, Figma, Slack, Notion, AWS, Vercel and many more
 - **SVG / PNG / JPG / ZIP export** — copy, download, or package icons right from the browser (ZIP is generated client-side)
 - **Bilingual UI** — English / ខ្មែរ with an instant language toggle
 - **Embedded assets** — Rayu Custom and Kantumruy Pro fonts plus the Fox logo are embedded in the page
